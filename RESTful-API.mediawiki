@@ -25,6 +25,8 @@ Invokes the main culebra UI.
 Shows some help about the basic commands.
 Help can also be obtained from the UI.
 
+[[images/culebra-help.png]]
+
 === Assets ===
 Gets the Android asset specified by the path that follows.
 
