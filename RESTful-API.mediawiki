@@ -80,6 +80,7 @@ For example the response is:
  { "device": "mako", "x": 768, "y": 1280, "artWidth": 428, "artHeight": 830, "screenshotWidth": 384, "screenshotX": 21, "screenshotY": 93 }
 
 === Javascript ===
+=== ObjectStorage ===
 === Storage ===
 === Template ===
 === UiAutomatorHelper ===
