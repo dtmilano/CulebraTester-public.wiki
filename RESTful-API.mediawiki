@@ -308,6 +308,15 @@ Clicks on the specified object and waits for the condition.
 |}
 ==== setText ====
 
+=== UiScrollable ===
+==== new ====
+==== getChildByText ====
+==== flingBackward ====
+==== flingForward ====
+==== flingToBeginning ====
+==== flingToEnd ====
+==== setAsHorizontalList ====
+==== setAsVerticalList ====
 == PUT method ==
 
 == POST method ==
