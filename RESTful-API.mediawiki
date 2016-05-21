@@ -52,18 +52,17 @@ For example the response is:
 
 Example output
 
-<code>
-Culebra Tester: Debug Info Helper
-Key | Value
-----|------
-Device|hammerhead
-Brand|Android
-Board|hammerhead
-Hardware|LGE
-Model|AOSP on HammerHead
-API|23
-Build|hammerhead MASTER
-</code>
+ Culebra Tester: Debug Info Helper
+ Key | Value
+ ----|------
+ Device|hammerhead
+ Brand|Android
+ Board|hammerhead
+ Hardware|LGE
+ Model|AOSP on HammerHead
+ API|23
+ Build|hammerhead MASTER
+
 === Device ===
 ==== getArt ====
 Gets the device art.
