@@ -33,6 +33,8 @@ Gets the Android asset specified by the path that follows.
 For example:
 <code>/Assets/path/to/file.txt</code>
 
+=== CulebraTester ===
+
 === Device ===
 ==== getArt ====
 Gets the device art.
