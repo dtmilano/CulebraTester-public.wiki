@@ -1,0 +1,47 @@
+__TOC__
+
+In order to be able to access some of the components that make up the whole '''Culebra Tester''' system, '''Culebra Tester Instrumentation''' has to be running.
+
+It's currently (''Android M'') not possible to start the '''Instrumentation''' from an '''Activity''', thus it has to be started in a different way.
+
+== Culebra Tester UI ==
+'''Culebra Tester UI''' shows the command that is required to be run to start the '''Instrumentation'''.
+
+[[images/culebra-ui-runtests.png]]
+
+'''NOTE''': The name of the script changed to `runinstrumentation.sh`
+
+== Command line ==
+=== Using server ===
+==== Linux and OS X ====
+Execute
+
+    $ curl -o - http://192.168.2.250:9999/Assets/runinstrumentation.sh | bash
+
+==== Windows ====
+?
+
+=== Using script ===
+If you have access to the source code, go to '''Culebra Tester''' directory and then execute:
+
+
+    $ ./culebratester.sh runinstrumentation
+
+This will start the Instrumentation on the selected device.
+
+The use of the script to start the Instrumentation is useful in some situations where the device has no network connectivity and it's not possible to use `curl` to run the script.
+
+==== Device with no network connectivity ====
+Once the Instrumentation has been started as described before, it is needed to forward the TCP ports so '''Culebra Tester UI''' can be accessed.
+
+    $ adb -s <serial-no> forward tcp:9999 tcp:9999
+
+Replace the serial number for the one corresponding to the device in use.
+
+Then you will be able to use
+
+    http://localhost:9999
+
+to access '''Culebra Tester UI'''.
+
+This has been mentioned in [https://github.com/dtmilano/CulebraTester/issues/3 If user doesn't want or can't connect device network CulebraTester can't continue #3].
