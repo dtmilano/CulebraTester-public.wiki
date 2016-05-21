@@ -35,12 +35,12 @@ For example:
 
 === CulebraTester ===
 ==== getInfo ====
-Gets the CulebraTester info
-{|
-! parameter !! description !! example 
-|-
-| model     || The device model || <code>model=nexus_4</code>
-|}
+Gets the CulebraTester info.
+
+For example the response is:
+
+<code>{ "status": "OK", "versionName": "0.8.10", "versionCode": 8010, "instrumentation": true }</code>
+
 === Device ===
 ==== getArt ====
 Gets the device art.
