@@ -228,6 +228,10 @@ Presses a specific key code.
 ==== pressRecentApps ====
 Press the RECENT APPS button.
 
+==== setOrientationLeft ====
+==== setOrientationNatural ====
+==== setOrientationRight ====
+
 ==== swipe ====
 Produces a swipe gesture on the device.
 Swipe can be invoked with 2 different set of parameters.
