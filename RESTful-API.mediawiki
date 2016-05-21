@@ -11,7 +11,7 @@ The generic format for the response is
 === Error ===
 The generic format for the error response is
 
- { "status": "ERROR", "msg": "Error message", ...}
+ { "status": "ERROR", "statusCode": n, "msg": "Error message", ...}
 
 
 == GET method ==
