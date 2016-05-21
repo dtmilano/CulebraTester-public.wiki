@@ -81,6 +81,13 @@ For example the response is:
 
 === Javascript ===
 === ObjectStorage ===
+==== list ====
+List the objects.
+
+Example output:
+
+ [{"oid":1,"object":"com.dtmilano.android.uiautomatorhelper.UiObject2Bundle@5198cf7"},{"oid":2,"object":"com.dtmilano.android.uiautomatorhelper.UiObject2Bundle@2de7764"},   {"oid":3,"object":"com.dtmilano.android.uiautomatorhelper.UiObject2Bundle@c717dcd"}, {"oid":4,"object":"com.dtmilano.android.uiautomatorhelper.UiObject2Bundle@a353682"}]
+
 === Storage ===
 === Template ===
 === UiAutomatorHelper ===
