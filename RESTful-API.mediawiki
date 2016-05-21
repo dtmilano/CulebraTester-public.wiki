@@ -50,6 +50,20 @@ For example the response is:
 | escape     || Escape HTML   || <code>escape=yes</code>
 |}
 
+Example output
+
+<code>
+Culebra Tester: Debug Info Helper
+Key | Value
+----|------
+Device|hammerhead
+Brand|Android
+Board|hammerhead
+Hardware|LGE
+Model|AOSP on HammerHead
+API|23
+Build|hammerhead MASTER
+</code>
 === Device ===
 ==== getArt ====
 Gets the device art.
