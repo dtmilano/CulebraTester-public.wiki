@@ -34,7 +34,13 @@ For example:
 <code>/Assets/path/to/file.txt</code>
 
 === CulebraTester ===
-
+==== getInfo ====
+Gets the CulebraTester info
+{|
+! parameter !! description !! example 
+|-
+| model     || The device model || <code>model=nexus_4</code>
+|}
 === Device ===
 ==== getArt ====
 Gets the device art.
