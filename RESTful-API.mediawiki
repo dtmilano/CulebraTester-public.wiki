@@ -41,6 +41,15 @@ For example the response is:
 
 <code>{ "status": "OK", "versionName": "0.8.10", "versionCode": 8010, "instrumentation": true }</code>
 
+==== getDebugInfo ====
+{|
+! parameter !! description !! example 
+|-
+| format     || Output format || <code>format=markdown</code>
+|-
+| escape     || Escape HTML   || <code>escape=yes</code>
+|}
+
 === Device ===
 ==== getArt ====
 Gets the device art.
