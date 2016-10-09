@@ -8,6 +8,8 @@ Hovering items on the hierarchy tree highlights the corresponding View on the de
 
 If the highlight color is **magenta** the View is clickable otherwise it will be **cyan**.
 
-## Open Notifications
+## Virtual Keyboard
+### Open Notifications
+Opens the Notifications bar.
 
 ![](images/features-open-notifications.png)
