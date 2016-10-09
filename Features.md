@@ -13,3 +13,9 @@ If the highlight color is **magenta** the View is clickable otherwise it will be
 Opens the Notifications bar.
 
 ![](images/features-open-notifications.png)
+
+### Open Quick Settings
+Opens Quick Settings screen.
+
+![](images/features-open-quick-settings.png)
+
