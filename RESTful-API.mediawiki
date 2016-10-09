@@ -25,11 +25,43 @@ Invokes the main culebra UI.
 Shows some help about the basic commands.
 Help can also be obtained from the UI.
 
+[[images/culebra-help.png]]
+
 === Assets ===
 Gets the Android asset specified by the path that follows.
 
 For example:
 <code>/Assets/path/to/file.txt</code>
+
+=== CulebraTester ===
+==== getInfo ====
+Gets the CulebraTester info.
+
+For example the response is:
+
+<code>{ "status": "OK", "versionName": "0.8.10", "versionCode": 8010, "instrumentation": true }</code>
+
+==== getDebugInfo ====
+{|
+! parameter !! description !! example 
+|-
+| format     || Output format || <code>format=markdown</code>
+|-
+| escape     || Escape HTML   || <code>escape=yes</code>
+|}
+
+Example output
+
+ Culebra Tester: Debug Info Helper
+ Key | Value
+ ----|------
+ Device|hammerhead
+ Brand|Android
+ Board|hammerhead
+ Hardware|LGE
+ Model|AOSP on HammerHead
+ API|23
+ Build|hammerhead MASTER
 
 === Device ===
 ==== getArt ====
@@ -48,6 +80,17 @@ For example the response is:
  { "device": "mako", "x": 768, "y": 1280, "artWidth": 428, "artHeight": 830, "screenshotWidth": 384, "screenshotX": 21, "screenshotY": 93 }
 
 === Javascript ===
+=== ObjectStorage ===
+==== list ====
+List the objects.
+
+Example output:
+
+ [{"oid":1,"object":"com.dtmilano.android.uiautomatorhelper.UiObject2Bundle@5198cf7"},
+ {"oid":2,"object":"com.dtmilano.android.uiautomatorhelper.UiObject2Bundle@2de7764"},
+ {"oid":3,"object":"com.dtmilano.android.uiautomatorhelper.UiObject2Bundle@c717dcd"},
+ {"oid":4,"object":"com.dtmilano.android.uiautomatorhelper.UiObject2Bundle@a353682"}]
+
 === Storage ===
 === Template ===
 === UiAutomatorHelper ===
@@ -185,6 +228,10 @@ Presses a specific key code.
 ==== pressRecentApps ====
 Press the RECENT APPS button.
 
+==== setOrientationLeft ====
+==== setOrientationNatural ====
+==== setOrientationRight ====
+
 ==== swipe ====
 Produces a swipe gesture on the device.
 Swipe can be invoked with 2 different set of parameters.
@@ -245,12 +292,31 @@ Waits for a window content update event to occur. If a package name for the wind
 | timeout   || the timeout in ms || <code>timeout=1000</code>
 |}
 === UiObject ===
+==== click ====
 ==== setText ====
 === UiObject2 ===
 ==== click ====
 Clicks on the specified object. The target object should have been found using [[RESTful-API#findObject]].
+==== clickAndWait ====
+Clicks on the specified object and waits for the condition.
+{|
+! parameter !! description !! example 
+|-
+| eventCondition     || the event condition to wait || <code>?</code>
+|-
+| timeout   || the timeout in ms || <code>timeout=1000</code>
+|}
 ==== setText ====
 
+=== UiScrollable ===
+==== new ====
+==== getChildByText ====
+==== flingBackward ====
+==== flingForward ====
+==== flingToBeginning ====
+==== flingToEnd ====
+==== setAsHorizontalList ====
+==== setAsVerticalList ====
 == PUT method ==
 
 == POST method ==

@@ -9,7 +9,7 @@ It's currently (''Android M'') not possible to start the '''Instrumentation''' f
 
 [[images/culebra-ui-runtests.png]]
 
-'''NOTE''': The name of the script changed to `runinstrumentation.sh`
+'''NOTE''': The name of the script changed to <code>runinstrumentation.sh</code>.
 
 == Command line ==
 === Using server ===
