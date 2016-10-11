@@ -1,12 +1,16 @@
 # UI Features
 
-## Hover hierarchy
+## Hierarchy
+
+### Hover hierarchy
 
 Hovering items on the hierarchy tree highlights the corresponding View on the device image.
 
 ![](images/features-hover-hierarchy.png)
 
 If the highlight color is **magenta** the View is clickable otherwise it will be **cyan**.
+
+## Source Code Generation
 
 ## Virtual Keyboard
 ### Open Notifications
