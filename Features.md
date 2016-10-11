@@ -6,7 +6,11 @@
 
 #### Set orientation
 
+![](images/features-scrollable-set-orientation.png)
+
 #### Fling
+
+![](images/features-scrollable-fling.png)
 
 ## Hierarchy
 
