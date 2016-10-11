@@ -1,5 +1,13 @@
 # UI Features
 
+## Device representation
+
+### Scrollables
+
+#### Set orientation
+
+#### Fling
+
 ## Hierarchy
 
 ### Hover hierarchy
