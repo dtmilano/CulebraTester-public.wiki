@@ -170,6 +170,32 @@ public class MyClassNameHere {
 
 = Javascript =
 
+```javascript
+/*************************************************************************
+ * CulebraTester (C) 2015-2016 Diego Torres Milano
+ *
+ * To run this code on CulebraTester use:
+ *     $ curl -o - -v -X POST --data-urlencode @/path/to/test.js http://192.168.2.245:9999/Javascript
+ *************************************************************************/
+var culebraTester = function() {
+    if (typeof UiAutomatorHelper !== "undefined") {
+        mDevice.pressHome();
+        // should add sleep here
+        mDevice.findObject(By.clazz(Pattern.compile(".*")).desc("Apps").pkg("com.android.launcher3")).clickAndWait(Until.newWindow(), DEFAULT_TIMEOUT);
+        (new UiScrollable(new UiSelector().resourceId("com.android.launcher3:id/apps_list_view").packageName("com.android.launcher3"))).getChildByDescription(new UiSelector().description("Contacts"), "Contacts", true).click();
+        final UiObject child1 = (new UiScrollable(new UiSelector().resourceId("com.android.contacts:id/tab_pager").index(1).packageName("com.android.contacts"))).getChildByText(new UiSelector().text("Donald Duck"), "Donald Duck", true);
+        assertThat(child1.getText(), is("Donald Duck"));
+        
+    }
+    else {
+        alert("This script only runs in UiAutomatorHelper WebView");
+    }
+};
+
+// This method helps re-invoke the script if some debugging is needed
+culebraTester();
+```
+
 = Qunit =
 
 = Groovy =
