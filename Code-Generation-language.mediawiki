@@ -86,6 +86,9 @@ if __name__ == '__main__':
 = Java =
 
 == UiAutomator ==
+This is also a very popular language generation selection.
+
+The code can be copied directly to '''Android Studio''' and run it from there.
 
 === Example ===
 ```java
