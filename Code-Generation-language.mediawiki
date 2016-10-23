@@ -200,4 +200,48 @@ culebraTester();
 
 = Qunit =
 
+== Example ==
+```javascript
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Culebra Tester: QUnit Example</title>
+    <link rel="stylesheet" href="http://code.jquery.com/qunit/qunit-1.20.0.css">
+    <style>
+        #qunit-header { background-color: #455A64; border-radius: 0px 0px 0 0; }
+        #qunit-header a { color: #FFFFFF; }
+        #qunit-userAgent { background-color: #607D8B; }
+        #qunit-testresult { background-color: #CFD8DC; }
+        #qunit-tests .pass { background-color: #CFD8DC; }
+    </style>
+</head>
+<body>
+<div id="qunit"></div>
+<div id="qunit-fixture"></div>
+<script src="http://code.jquery.com/qunit/qunit-1.20.0.js"></script>
+<script>
+QUnit.test( "Preconditions", function( assert ) {
+  assert.ok( typeof UiAutomatorHelper !== 'undefined', "UiAutomatorHelper found!" );
+});
+
+QUnit.test( "Culebra Test", function( assert ) {
+    mDevice.pressHome();
+    // should add sleep here
+    mDevice.findObject(By.clazz(Pattern.compile(".*")).desc("Apps").pkg("com.android.launcher3")).clickAndWait(Until.newWindow(), DEFAULT_TIMEOUT);
+    (new UiScrollable(new UiSelector().resourceId("com.android.launcher3:id/apps_list_view").packageName("com.android.launcher3"))).getChildByDescription(new UiSelector().description("Contacts"), "Contacts", true).click();
+    final UiObject child1 = (new UiScrollable(new UiSelector().resourceId("com.android.contacts:id/tab_pager").index(1).packageName("com.android.contacts"))).getChildByText(new UiSelector().text("Donald Duck"), "Donald Duck", true);
+    assertThat(child1.getText(), is("Donald Duck"));
+    
+    assert.ok( true, "We are not generating test conditions yet" );
+});
+
+QUnit.test( "Always fails", function( assert ) {
+  assert.ok( 1 === 0, "Always fails" );
+});
+</script>
+</body>
+</html>
+```
+
 = Groovy =
