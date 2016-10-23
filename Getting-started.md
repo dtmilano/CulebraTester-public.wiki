@@ -28,5 +28,12 @@ For a more detailed discussion on this topic visit [[Running-the-Instrumentation
 |:----------|
 |As soon as the Instrumentation starts **CulebraTester** application will exit as they both cannot exist together, so it's normal to see it being dismissed from the screen after you run previous command.|
 
+# Interact with the main UI
+
+![](images/getting-started-main-ui.png)
+
+The main UI is showing on your browser so you can start interacting with your device and create tests that can be saved and run them at a later time in a stand-alone way, that is **CulebraTester** will be only needed to generate the tests.
+
+
 # More
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum iaculis malesuada lacus, vitae fringilla nulla convallis nec. Sed vel suscipit risus. Quisque quis sem vulputate, lacinia neque vel, rhoncus risus. Pellentesque tempor orci tempor justo imperdiet, eu aliquet risus fringilla. Sed elementum sodales ligula ac tristique. Maecenas vel blandit mauris. Vestibulum magna nisl, sodales in nulla non, pellentesque vulputate arcu. Curabitur laoreet nunc nibh, tempor pretium leo lobortis et. Donec eget euismod ipsum. Curabitur erat turpis, viverra vel maximus quis, suscipit vitae velit.
