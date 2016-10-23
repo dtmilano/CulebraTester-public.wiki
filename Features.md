@@ -2,6 +2,12 @@
 
 ## Device representation
 
+### Touch
+
+### Long touch
+
+### Swipe
+
 ### Scrollables
 
 #### Set orientation
