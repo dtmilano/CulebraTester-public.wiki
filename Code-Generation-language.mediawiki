@@ -87,6 +87,78 @@ if __name__ == '__main__':
 
 == UiAutomator ==
 
+=== Example ===
+```java
+package my.package.here;
+
+/*************************************************************************
+ * CulebraTester (C) 2015-2016 Diego Torres Milano
+ *
+ * <p/>
+ ************************************************************************/
+
+import android.app.Instrumentation;
+import android.support.test.InstrumentationRegistry;
+import android.support.test.filters.SdkSuppress;
+import android.support.test.runner.AndroidJUnit4;
+import android.support.test.uiautomator.By;
+import android.support.test.uiautomator.UiDevice;
+import android.support.test.uiautomator.UiObject;
+import android.support.test.uiautomator.UiObjectNotFoundException;
+import android.support.test.uiautomator.UiScrollable;
+import android.support.test.uiautomator.UiSelector;
+import android.support.test.uiautomator.Until;
+import android.util.Log;
+import android.view.KeyEvent;
+
+import org.junit.Before;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+
+import java.util.Calendar;
+import java.util.regex.Pattern;
+
+import static junit.framework.Assert.assertTrue;
+import static org.hamcrest.MatcherAssert.assertThat;
+import static org.hamcrest.core.Is.is;
+import static org.hamcrest.core.IsNull.notNullValue;
+
+/**
+ * @@Test comment here@@
+ */
+@RunWith(AndroidJUnit4.class)
+@SdkSuppress(minSdkVersion = 18)
+public class MyClassNameHere {
+    private static final String TAG = "@@MyClassNameHere@@";
+    private static final long DEFAULT_TIMEOUT = 1000;
+    private UiDevice mDevice;
+
+    @Before
+    public void setUp() {
+        // Initialize UiDevice instance
+        final Instrumentation instrumentation = InstrumentationRegistry.getInstrumentation();
+        mDevice = UiDevice.getInstance(instrumentation);
+    }
+
+    /**
+     * @@Test comment here@@
+     *
+     * @throws Exception
+     */
+    @Test
+    public void culebraGeneratedTest() throws Exception {
+        mDevice.pressHome();
+        // should add sleep here
+        mDevice.findObject(By.clazz(Pattern.compile(".*")).desc("Apps").pkg("com.android.launcher3")).clickAndWait(Until.newWindow(), DEFAULT_TIMEOUT);
+        (new UiScrollable(new UiSelector().resourceId("com.android.launcher3:id/apps_list_view").packageName("com.android.launcher3"))).getChildByDescription(new UiSelector().description("Contacts"), "Contacts", true).click();
+        final UiObject child1 = (new UiScrollable(new UiSelector().resourceId("com.android.contacts:id/tab_pager").index(1).packageName("com.android.contacts"))).getChildByText(new UiSelector().text("Donald Duck"), "Donald Duck", true);
+        assertThat(child1.getText(), is("Donald Duck"));
+        
+    }
+
+}
+```
+
 == Espresso ==
 
 = Javascript =
