@@ -169,6 +169,8 @@ public class MyClassNameHere {
 == Espresso ==
 
 = Javascript =
+=== Example ===
+This is the exact code generated after interacting with the UI and doing some simple steps starting an app and creating a test condition.
 
 ```javascript
 /*************************************************************************
