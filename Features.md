@@ -6,9 +6,13 @@
 
 Touching on the device representation sends the touch event to the device connected and if *RECORDING* is active it will generate the line to reproduce such event when the test is run.
 
+Feedback about the touched View or Point is showed on the device representation screen.
+
 ![](images/features-touch.png)
 
 ### Long touch
+
+A *long touch* can be produced by long clicking with the mouse on the device representation or using the context menu.
 
 ![](images/features-long-touch.png)
 
