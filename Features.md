@@ -6,7 +6,11 @@
 
 ### Long touch
 
+![](images/features-long-touch.png)
+
 ### Swipe
+
+![](images/features-swipe.png)
 
 ### Scrollables
 
