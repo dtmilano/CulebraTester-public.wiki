@@ -10,6 +10,8 @@ Python is one of the most common language selection. The generated tests are bas
 
 == Example ==
 
+This is the exact code generated after interacting with the UI and doing some simple steps starting an app and creating a test condition.
+
 ```python
 #! /usr/bin/env python
 # -*- coding: utf-8 -*-
@@ -91,6 +93,8 @@ This is also a very popular language generation selection.
 The code can be copied directly to '''Android Studio''' and run it from there.
 
 === Example ===
+This is the exact code generated after interacting with the UI and doing some simple steps starting an app and creating a test condition.
+
 ```java
 package my.package.here;
 
