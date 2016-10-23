@@ -5,6 +5,7 @@
 ### Scrollables
 
 #### Set orientation
+Set the scrollable orientation so next action (i.e. fling) will use that orientation to know which direction to scroll.
 
 ![](images/features-scrollable-set-orientation.png)
 
