@@ -250,3 +250,6 @@ QUnit.test( "Always fails", function( assert ) {
 ```
 
 = Groovy =
+
+= Screen Record =
+This is the '''Screen Record''' of the actions performed during the test generation.
