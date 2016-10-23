@@ -35,7 +35,7 @@ For a more detailed discussion on this topic visit [[Running-the-Instrumentation
 The main UI is showing on your browser so you can start interacting with your device and create tests that can be saved and run them at a later time in a stand-alone way, that is **CulebraTester** will be only needed to generate the tests.
 
 From here you can
-* Select [[**Code Generation** language]]
+* Select [[Code Generation language]]
 * Interact with the **Device**
 * Change CulebraTester **Settings**
 * Obtain **Info** about CulebraTester
