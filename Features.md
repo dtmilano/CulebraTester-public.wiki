@@ -4,6 +4,10 @@
 
 ### Touch
 
+Touching on the device representation sends the touch event to the device connected and if *RECORDING* is active it will generate the line to reproduce such event when the test is run.
+
+![](images/features-touch.png)
+
 ### Long touch
 
 ![](images/features-long-touch.png)
