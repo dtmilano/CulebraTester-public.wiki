@@ -172,6 +172,8 @@ public class MyClassNameHere {
 === Example ===
 This is the exact code generated after interacting with the UI and doing some simple steps starting an app and creating a test condition.
 
+'''Under Construction'''
+
 ```javascript
 /*************************************************************************
  * CulebraTester (C) 2015-2016 Diego Torres Milano
@@ -185,7 +187,7 @@ var culebraTester = function() {
         // should add sleep here
         mDevice.findObject(By.clazz(Pattern.compile(".*")).desc("Apps").pkg("com.android.launcher3")).clickAndWait(Until.newWindow(), DEFAULT_TIMEOUT);
         (new UiScrollable(new UiSelector().resourceId("com.android.launcher3:id/apps_list_view").packageName("com.android.launcher3"))).getChildByDescription(new UiSelector().description("Contacts"), "Contacts", true).click();
-        final UiObject child1 = (new UiScrollable(new UiSelector().resourceId("com.android.contacts:id/tab_pager").index(1).packageName("com.android.contacts"))).getChildByText(new UiSelector().text("Donald Duck"), "Donald Duck", true);
+        UiObject child1 = (new UiScrollable(new UiSelector().resourceId("com.android.contacts:id/tab_pager").index(1).packageName("com.android.contacts"))).getChildByText(new UiSelector().text("Donald Duck"), "Donald Duck", true);
         assertThat(child1.getText(), is("Donald Duck"));
         
     }
@@ -202,6 +204,8 @@ culebraTester();
 
 == Example ==
 This is the exact code generated after interacting with the UI and doing some simple steps starting an app and creating a test condition.
+
+'''Under Construction'''
 
 ```javascript
 <!DOCTYPE html>
@@ -232,8 +236,7 @@ QUnit.test( "Culebra Test", function( assert ) {
     // should add sleep here
     mDevice.findObject(By.clazz(Pattern.compile(".*")).desc("Apps").pkg("com.android.launcher3")).clickAndWait(Until.newWindow(), DEFAULT_TIMEOUT);
     (new UiScrollable(new UiSelector().resourceId("com.android.launcher3:id/apps_list_view").packageName("com.android.launcher3"))).getChildByDescription(new UiSelector().description("Contacts"), "Contacts", true).click();
-    final UiObject child1 = (new UiScrollable(new UiSelector().resourceId("com.android.contacts:id/tab_pager").index(1).packageName("com.android.contacts"))).getChildByText(new UiSelector().text("Donald Duck"), "Donald Duck", true);
-    assertThat(child1.getText(), is("Donald Duck"));
+    UiObject child1 = (new UiScrollable(new UiSelector().resourceId("com.android.contacts:id/tab_pager").index(1).packageName("com.android.contacts"))).getChildByText(new UiSelector().text("Donald Duck"), "Donald Duck", true);
     
     assert.ok( true, "We are not generating test conditions yet" );
 });
