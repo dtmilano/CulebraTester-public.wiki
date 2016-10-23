@@ -253,3 +253,5 @@ QUnit.test( "Always fails", function( assert ) {
 
 = Screen Record =
 This is the '''Screen Record''' of the actions performed during the test generation.
+
+![](images/culebra-example-test.gif)
