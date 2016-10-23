@@ -8,7 +8,7 @@ Touching on the device representation sends the touch event to the device connec
 
 Feedback about the touched View or Point is showed on the device representation screen.
 
-Also, feedback about the screen being updated after the event was sent is indicated by the blue mask.
+Also, feedback about the screen being updated after the event was sent is indicated by the blue mask that covers the screen while finishing the operation.
 
 ![](images/features-touch.png)
 
