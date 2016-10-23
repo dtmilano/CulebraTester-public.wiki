@@ -10,7 +10,7 @@ Python is one of the most common language selection. The generated tests are bas
 
 == Example ==
 
-```
+```python
 #! /usr/bin/env python
 # -*- coding: utf-8 -*-
 '''
