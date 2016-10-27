@@ -1,6 +1,6 @@
 # CulebraTester-public wiki
 
-<a href="#"><img src="images/culebra-logo-transparent-204x209-rb-border.png" align="left" hspace="0" vspace="6"></a>
+<a href="#"><img src="https://github.com/dtmilano/CulebraTester-public/wiki/images/culebra-logo-transparent-204x209-rb-border.png" align="left" hspace="0" vspace="6"></a>
 
 Welcome to the CulebraTester-public wiki!
 
