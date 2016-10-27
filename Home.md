@@ -1,3 +1,7 @@
+# CulebraTester-public wiki
+
+<a href="#"><img src="images/culebra-logo-transparent-204x209-rb-border.png" align="left" hspace="0" vspace="6"></a>
+
 Welcome to the CulebraTester-public wiki!
 
 
