@@ -55,4 +55,4 @@ Once run by some of the alternatives mentioned above, the Instrumentation will r
     com.dtmilano.android.uiautomatorhelper.UiAutomatorHelper:
 
 
- It will run until '''CulebraTester''' Quits or it is interrupted (i.e. CTRL-C)
+It will run until '''CulebraTester''' Quits or it is interrupted (i.e. CTRL-C)
