@@ -49,7 +49,7 @@ This has been mentioned in [https://github.com/dtmilano/CulebraTester/issues/3 I
 == Instrumentation ==
 Once run by some of the alternatives mentioned above, the Instrumentation will run and wait
 
-    $ curl -s http://192.168.2.245:9999/Assets/runinstrumentation.sh | bash
+    $ curl -s http://192.168.2.250:9999/Assets/runinstrumentation.sh | bash
     
     com.dtmilano.android.uiautomatorhelper.UiAutomatorHelper:
 
