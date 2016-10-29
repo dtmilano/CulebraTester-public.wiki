@@ -94,8 +94,24 @@ Example output:
 === Storage ===
 === Template ===
 === UiAutomatorHelper ===
+
 ==== quit ====
 Quits the Instrumentation and Service.
+
+==== recording ====
+
+===== action =====
+{|
+! action !! description
+|-
+| start    || Starts recording         
+|-
+| stop    || Stops recording
+|-
+| getState || Gets recording state
+|-
+| setLanguage ||  Sets recording language to one of Python,Java,Javascript or Groovy
+|}
 
 === UiDevice ===
 ==== click ====
