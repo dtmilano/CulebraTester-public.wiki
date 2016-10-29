@@ -102,15 +102,17 @@ Quits the Instrumentation and Service.
 
 ===== action =====
 {|
-! action !! description
+! action      !! description
 |-
-| start    || Starts recording         
+| getState    || Gets recording state
 |-
-| stop    || Stops recording
-|-
-| getState || Gets recording state
+| save        || Saves the recording
 |-
 | setLanguage ||  Sets recording language to one of Python,Java,Javascript or Groovy
+|-
+| start       || Starts recording         
+|-
+| stop        || Stops recording
 |}
 
 === UiDevice ===
