@@ -352,6 +352,18 @@ Clicks on the specified object and waits for the condition.
 |-
 | timeout   || the timeout in ms || <code>timeout=1000</code>
 |}
+
+The format of the event condition string is
+
+     event:conditon@value,...
+
+Where '''event''' can be one of
+* until
+
+and '''contion'''
+* newWindow
+* scrollFinished@direction
+
 ==== getText ====
 ==== isChecked ====
 ==== setText ====
