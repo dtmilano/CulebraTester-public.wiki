@@ -89,6 +89,11 @@ Gets the object corresponding to the OID.
 |-
 | oid    || object ID             || <code>oid=123</code>
 |}
+
+Example output:
+
+ {"oid":1,"object":"{ \"uis\":\"android.support.test.uiautomator.UiScrollable@f102e21\",\"selector\":\"new UiSelector().resourceId(\"com.android.launcher3:id/apps_list_view\").packageName(\"com.android.launcher3\")\" }","class":"com.dtmilano.android.uiautomatorhelper.UiScrollableBundle"}
+
 ==== list ====
 List the objects.
 
