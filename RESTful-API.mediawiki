@@ -331,10 +331,15 @@ Waits for a window content update event to occur. If a package name for the wind
 |-
 | timeout   || the timeout in ms || <code>timeout=1000</code>
 |}
+
+
 === UiObject ===
 ==== click ====
+==== getText ====
 ==== isChecked ====
 ==== setText ====
+
+
 === UiObject2 ===
 ==== click ====
 Clicks on the specified object. The target object should have been found using [[RESTful-API#findObject]].
@@ -347,6 +352,7 @@ Clicks on the specified object and waits for the condition.
 |-
 | timeout   || the timeout in ms || <code>timeout=1000</code>
 |}
+==== getText ====
 ==== isChecked ====
 ==== setText ====
 
