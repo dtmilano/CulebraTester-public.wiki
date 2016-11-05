@@ -348,7 +348,7 @@ Clicks on the specified object and waits for the condition.
 {|
 ! parameter !! description !! example 
 |-
-| eventCondition     || the event condition to wait || <code>?</code>
+| eventCondition     || the event condition to wait || <code>eventCondition=until:newWindow</code>
 |-
 | timeout   || the timeout in ms || <code>timeout=1000</code>
 |}
