@@ -81,6 +81,14 @@ For example the response is:
 
 === Javascript ===
 === ObjectStorage ===
+==== get ====
+Gets the object corresponding to the OID.
+
+{|
+! parameter !! description !! example 
+|-
+| oid    || object ID             || <code>oid=123</code>
+|}
 ==== list ====
 List the objects.
 
