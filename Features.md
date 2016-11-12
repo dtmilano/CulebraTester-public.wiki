@@ -33,6 +33,11 @@ Set the scrollable orientation so next action (i.e. fling) will use that orienta
 
 ![](images/features-scrollable-fling.png)
 
+#### Orientation
+Different orientations are supported (provided as an **In-App Purchase**)
+
+![](images/features-orientation-landscape.png)
+
 ## Hierarchy
 
 ### Hover hierarchy
