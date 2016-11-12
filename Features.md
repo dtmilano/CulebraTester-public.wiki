@@ -34,7 +34,8 @@ Set the scrollable orientation so next action (i.e. fling) will use that orienta
 ![](images/features-scrollable-fling.png)
 
 #### Orientation
-Different orientations are supported (provided as an **In-App Purchase**)
+Different orientations are supported (provided as an **In-App Purchase**).
+The left menu has been collapsed to give the device representation more room.
 
 ![](images/features-orientation-landscape.png)
 
