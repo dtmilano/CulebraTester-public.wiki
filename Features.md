@@ -18,6 +18,14 @@ A *long touch* can be produced by long clicking with the mouse on the device rep
 
 ![](images/features-long-touch.png)
 
+### Touch and long touch a point
+
+Sometimes, there are applications that create there own custom Views and handle the touch events inside.
+Then, if we touch using the normal [[Touch]], the touch even will be generated in the center of the View and the custom View may understand it differently.
+For such cases, *touch point* and *long touch point* allow more precise control of the event.
+
+![](images/features-touch-point.png)
+
 ### Swipe
 
 ![](images/features-swipe.png)
