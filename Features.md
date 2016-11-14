@@ -28,6 +28,8 @@ For such cases, *touch point* and *long touch point* allow more precise control 
 
 ![](images/features-touch-point.png)
 
+In this case, *SIGN UP* is not an extra button so we can use *touch point* to touch it.
+
 ### Swipe
 
 ![](images/features-swipe.png)
