@@ -61,6 +61,10 @@ Hovering items on the hierarchy tree highlights the corresponding View on the de
 
 If the highlight color is **magenta** the View is clickable otherwise it will be **cyan**.
 
+This way you can even interact with **web content** which is also displayed in the hierarchy.
+
+![](images/features-web-content.png)
+
 ## Source Code Generation
 
 ## Virtual Keyboard
