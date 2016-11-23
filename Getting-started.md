@@ -8,7 +8,7 @@ This starts the network server and you will be able to connect to the URL shown 
 
 # Open the URL
 
-Entering aforementioned URL in your browser **CulebraTester** main page will be opened.
+Entering aforementioned URL in your desktop browser **CulebraTester** main page will be opened.
 
 ![](images/getting-started-open-url.png)
 
