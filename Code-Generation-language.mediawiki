@@ -170,7 +170,7 @@ public class MyClassNameHere {
 '''Under Construction'''
 
 = Javascript =
-This is the only scripting language that can be executed directly on the device. In order to achieve this **CulebraTester** includes a specialized WebView to run the tests.
+This is the only scripting language that can be executed directly on the device. In order to achieve this '''CulebraTester''' includes a specialized WebView to run the tests.
 
 The script can be POSTed to a dedicated endpoint and then executed.
 
