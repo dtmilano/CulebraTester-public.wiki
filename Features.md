@@ -58,7 +58,7 @@ Generates a *pinch open* or *pinch close* gesture.
 ### Update
 Sometimes it's needed to force an update of the screen because for example there has been interaction on the device itself and the changes need to be reflected in the UI or because the screen took longer than expected to change and when the UI took the scrrenshot and hierarchy dump it wasn't ready yet.
 
-![](images/features-update.png)
+![](images/features-ipdate.png)
 
 ### Orientation
 Different orientations are supported (provided as an **In-App Purchase**).
