@@ -182,7 +182,9 @@ Sets the resource name criteria for matching. A UI element will be considered a 
 {|
 ! parameter !! description !! example
 |-
-| selector || the selector || <code>selector=res@com.android.calendar:id/d0_label</code>
+| uiSelector || the selector || <code>selector=res@com.android.calendar:id/d0_label</code>
+|-
+| bySelector || the selector || <code>selector=res@com.android.calendar:id/d0_label</code>
 |}
 
 The format of the selector string is
