@@ -42,10 +42,25 @@ Set the scrollable orientation so next action (i.e. fling) will use that orienta
 ![](images/features-scrollable-set-orientation.png)
 
 #### Fling
+Flings the scrollable using the previously selected orientation (or default if not set)
 
 ![](images/features-scrollable-fling.png)
 
-#### Orientation
+### Pinch Open/Close
+Generates a *pinch open* or *pinch close* gesture.
+
+##### Before
+![](images/features-pinch-open-before.png)
+
+##### After
+![](images/features-pinch-open-after.png)
+
+### Update
+Sometimes it's needed to force an update of the screen because for example there has been interaction on the device itself and the changes need to be reflected in the UI or because the screen took longer than expected to change and when the UI took the scrrenshot and hierarchy dump it wasn't ready yet.
+
+![](images/features-update.png)
+
+### Orientation
 Different orientations are supported (provided as an **In-App Purchase**).
 The left menu has been collapsed to give the device representation more room.
 
