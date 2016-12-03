@@ -337,7 +337,7 @@ Waits for a window content update event to occur. If a package name for the wind
 
 === UiObject ===
 ==== click ====
-Clicks on the specified object. The target object should have been found using [[RESTful-API#findObject]].
+Clicks on the specified object. The target object should have been found using [[RESTful-API#findObject]] with *uiSelector*.
 
 ==== getText ====
 ==== isChecked ====
@@ -346,7 +346,7 @@ Clicks on the specified object. The target object should have been found using [
 
 === UiObject2 ===
 ==== click ====
-Clicks on the specified object. The target object should have been found using [[RESTful-API#findObject]].
+Clicks on the specified object. The target object should have been found using [[RESTful-API#findObject]] with *bySelector*.
 
 ==== clickAndWait ====
 Clicks on the specified object and waits for the condition.
