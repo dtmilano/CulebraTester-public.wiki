@@ -88,10 +88,10 @@ Right-clicking on the **Back-up my data** Switch in Settings as shown in by prev
 
 
 ```java
-        final UiObject2 uio23 = mDevice.findObject(By.res("android:id/switchWidget")
-            .clazz("android.widget.Switch").text("ON")
-            .pkg("com.android.settings"));
-        assertThat(uio23.isChecked(), is(true));
+    final UiObject2 uio23 = mDevice.findObject(By.res("android:id/switchWidget")
+        .clazz("android.widget.Switch").text("ON")
+        .pkg("com.android.settings"));
+    assertThat(uio23.isChecked(), is(true));
 ```
 ### Update
 Sometimes it's needed to force an update of the screen because for example there has been interaction on the device itself and the changes need to be reflected in the UI or because the screen took longer than expected to change and when the UI took the screenshot and hierarchy dump it wasn't ready yet.
