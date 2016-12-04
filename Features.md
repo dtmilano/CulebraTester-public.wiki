@@ -17,6 +17,7 @@ The options included are
 ## Indicators
 
 ### Recording Indicator
+While recording the **RECORDING** indicator blinks on the top left corner.
 
 ## Device representation
 
