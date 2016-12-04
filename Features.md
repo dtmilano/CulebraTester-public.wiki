@@ -88,7 +88,9 @@ Right-clicking on the **Back-up my data** Switch in Settings as shown in by prev
 
 
 ```java
-        final UiObject2 uio23 = mDevice.findObject(By.res("android:id/switchWidget").clazz("android.widget.Switch").text("ON").pkg("com.android.settings"));
+        final UiObject2 uio23 = mDevice.findObject(By.res("android:id/switchWidget")
+            .clazz("android.widget.Switch").text("ON")
+            .pkg("com.android.settings"));
         assertThat(uio23.isChecked(), is(true));
 ```
 ### Update
