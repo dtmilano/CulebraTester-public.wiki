@@ -96,6 +96,16 @@ This way you can even interact with **web content** which is also displayed in t
 ![](images/features-web-content.png)
 
 ## Source Code Generation
+The buttons to 
+* Start recording
+* Stop recording
+* Pause recording
+* Save recording
+are at the top.
+
+The generated code, if any, is presented bellow the buttons.
+
+![](images/features-source-code.png)
 
 ## Virtual Keyboard
 ### Open Notifications
