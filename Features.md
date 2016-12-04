@@ -1,5 +1,20 @@
 # UI Features
 
+## Controls
+
+### Shortcuts Menu
+The most common commands are available through the **Shortcuts Menu**
+
+![](images/features-shortcuts.png)
+
+The options included are
+* Start recording
+* Stop recording
+* Pause recording
+* Save recording
+* Quit
+
+
 ## Device representation
 
 ### Touch
