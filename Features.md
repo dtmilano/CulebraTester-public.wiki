@@ -74,8 +74,25 @@ Generates a *pinch open* or *pinch close* gesture.
 ##### After
 ![](images/features-pinch-open-after.png)
 
+### Take Screenshot
+
+### Test Conditions
+While **RECORDING** several test conditions can be generated and the best alternative depending on the context is selected by **CulebraTester**. The test menu contains
+* Assert View Exists
+* Assert Equals
+* Assert Same Value
+
+![](images/features-test-conditions.png)
+
+Right-clicking on the **Back-up my data** Switch in Settings as shown in by previous screenshots, the following lines are generated (assuming code generation is set to Java UiAutomator)
+
+
+```java
+        final UiObject2 uio23 = mDevice.findObject(By.res("android:id/switchWidget").clazz("android.widget.Switch").text("ON").pkg("com.android.settings"));
+        assertThat(uio23.isChecked(), is(true));
+```
 ### Update
-Sometimes it's needed to force an update of the screen because for example there has been interaction on the device itself and the changes need to be reflected in the UI or because the screen took longer than expected to change and when the UI took the scrrenshot and hierarchy dump it wasn't ready yet.
+Sometimes it's needed to force an update of the screen because for example there has been interaction on the device itself and the changes need to be reflected in the UI or because the screen took longer than expected to change and when the UI took the screenshot and hierarchy dump it wasn't ready yet.
 
 ![](images/features-ipdate.png)
 
