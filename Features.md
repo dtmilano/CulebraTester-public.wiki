@@ -14,6 +14,9 @@ The options included are
 * Save recording
 * Quit
 
+## Indicators
+
+### Recording Indicator
 
 ## Device representation
 
