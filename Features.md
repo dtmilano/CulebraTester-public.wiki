@@ -75,6 +75,7 @@ Generates a *pinch open* or *pinch close* gesture.
 ![](images/features-pinch-open-after.png)
 
 ### Take Screenshot
+Takes the screenshot and saves it to a file.
 
 ### Test Conditions
 While **RECORDING** several test conditions can be generated and the best alternative depending on the context is selected by **CulebraTester**. The test menu contains
