@@ -142,3 +142,7 @@ Opens Quick Settings screen.
 
 ![](images/features-open-quick-settings.png)
 
+# Support for different form-factors
+## Wear
+
+![](images/features-wear.png)
