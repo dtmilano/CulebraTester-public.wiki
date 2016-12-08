@@ -20,11 +20,10 @@ Execute
 
 If there are more than one device connected a menu will be presented to select the target device
 
-```
-1) emulator-5554	device
-2) 01234567890123	device
-Select the device to use, <Q> to quit:
-``` 
+    1) emulator-5554	device
+    2) 01234567890123	device
+    Select the device to use, <Q> to quit:
+
 
 ==== Windows ====
 ?
