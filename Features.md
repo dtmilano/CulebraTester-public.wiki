@@ -1,6 +1,3 @@
-- 
-{:toc}
-
 # UI Features
 
 ## Controls
