@@ -21,6 +21,12 @@ While recording the **RECORDING** indicator blinks on the top left corner.
 
 ## Device representation
 
+### Text input
+
+Text can be entered in a dialog box using the local keyboard and then sent to a UiObject.
+
+![](images/features-enter-text.png)
+
 ### Touch
 
 Touching on the device representation sends the touch event to the device connected and if *RECORDING* is active it will generate the line to reproduce such event when the test is run.
