@@ -1,6 +1,6 @@
 # Start CulebraTester application
 
-Once installed form Play run **CulebraTester**
+Once installed from Play run **CulebraTester**
 
 ![](images/culebra-nexus5.png)
 
@@ -14,7 +14,7 @@ Entering aforementioned URL in your desktop browser **CulebraTester** main page 
 
 # Run the Instrumentation
 
-At this point you need `adb` connected to your device to be able to run the Instrumentation. Once it's done the `adb` connection is not needed any more as all the communication happens through the network.
+At this point, you need `add` connected to your device to be able to run the Instrumentation. Once it's done the `add` connection is not needed anymore as all the communication happens through the network.
 
 There are several ways of running the Instrumentation, the simplest one is to copy and paste in your terminal the command given by the main page, in this example
 
@@ -26,7 +26,7 @@ For a more detailed discussion on this topic visit [[Running-the-Instrumentation
 
 | Important |
 |:----------|
-|As soon as the Instrumentation starts **CulebraTester** application will exit as they both cannot exist together, so it's normal to see it being dismissed from the screen after you run previous command.|
+|As soon as the Instrumentation starts **CulebraTester** application will exit as they both cannot exist together, so it's normal to see it being dismissed from the screen after you run the previous command.|
 
 # Interact with the main UI
 
