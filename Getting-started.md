@@ -42,8 +42,10 @@ From here you can
 * Send **Feddback**
 * Obtain **Help**
 
+Or use the [Shortcuts Menu](https://github.com/dtmilano/CulebraTester-public/wiki/Features#shortcuts-menu) to quickly access the most common actions.
+
 # Features
-There are many more ways to interact with the device representation and generate code, see the complete list of [[Features]].
+There are much more ways to interact with the device representation and generate code, see the complete list of [[Features]].
 
 # More
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum iaculis malesuada lacus, vitae fringilla nulla convallis nec. Sed vel suscipit risus. Quisque quis sem vulputate, lacinia neque vel, rhoncus risus. Pellentesque tempor orci tempor justo imperdiet, eu aliquet risus fringilla. Sed elementum sodales ligula ac tristique. Maecenas vel blandit mauris. Vestibulum magna nisl, sodales in nulla non, pellentesque vulputate arcu. Curabitur laoreet nunc nibh, tempor pretium leo lobortis et. Donec eget euismod ipsum. Curabitur erat turpis, viverra vel maximus quis, suscipit vitae velit.
