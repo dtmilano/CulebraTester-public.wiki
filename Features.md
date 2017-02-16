@@ -39,15 +39,15 @@ Also, feedback about the screen being updated after the event was sent is indica
 
 ### Long touch
 
-A *long touch* can be produced by long clicking with the mouse on the device representation or using the context menu.
+A *long touch* can be produced by long clicking with the mouse on the device representation or use the context menu.
 
 ![](images/features-long-touch.png)
 
 ### Touch and long touch a point
 
-Sometimes, there are applications that create there own custom Views and handle the touch events inside.
+Sometimes, there are applications that create their own custom Views and handle the touch events inside.
 
-Then, if we touch using the normal [[Features#Touch]], the touch even will be generated in the center of the View and the custom View may understand it differently.
+Then, if we touch using the normal [[Features#Touch]], the touch event will be generated in the center of the View and the custom View may understand it differently.
 
 For such cases, *touch point* and *long touch point* allow more precise control of the event.
 
@@ -78,7 +78,9 @@ While recording, and the context menu is displayed over a scrollable, the option
 
  This option generates code similar to this one.
 
-`List<UiObject2> children = mDevice.findObjects(By.res("android:id/text1").pkg("com.dtmilano.android.demoapplication"));`
+```java
+List<UiObject2> children = mDevice.findObjects(By.res("android:id/text1").pkg("com.dtmilano.android.demoapplication"));
+```
 
 
 ### Pinch Open/Close
@@ -125,7 +127,7 @@ The left menu has been collapsed to give the device representation more room.
 
 ### Hover hierarchy
 
-Hovering items on the hierarchy tree highlights the corresponding View on the device image.
+Hovering items on the hierarchy tree highlight the corresponding View on the device image.
 
 ![](images/features-hover-hierarchy.png)
 
