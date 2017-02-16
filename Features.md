@@ -71,6 +71,16 @@ Flings the scrollable using the previously selected orientation (or default if n
 
 ![](images/features-scrollable-fling.png)
 
+#### Enumerate Children
+While recording, and the context menu is displayed over a scrollable, the option *Enumerate Children* exists.
+
+![](images/features-enumerate-children.png)
+
+ This option generates code similar to this one.
+
+`List<UiObject2> children = mDevice.findObjects(By.res("android:id/text1").pkg("com.dtmilano.android.demoapplication"));`
+
+
 ### Pinch Open/Close
 Generates a *pinch open* or *pinch close* gesture.
 
