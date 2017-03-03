@@ -78,3 +78,5 @@ It will run until '''CulebraTester''' Quits or it is interrupted (i.e. CTRL-C)
  INSTRUMENTATION_STATUS: id=ActivityManagerService
  INSTRUMENTATION_STATUS: Error=Unable to find instrumentation info for: ComponentInfo{com.dtmilano.android.culebratester.test/com.dtmilano.android.uiautomatorhelper.UiAutomatorHelperTestRunner}
  INSTRUMENTATION_STATUS_CODE: -1</nowiki>
+
+This indicates the Instrumentation APK has not been installed.
