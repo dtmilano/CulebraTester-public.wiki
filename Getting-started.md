@@ -22,7 +22,7 @@ There are several ways of running the Instrumentation, the simplest one is to co
 $ curl -s http://192.168.2.245:9999/Assets/runinstrumentation.sh | bash
 ```
 
-For a more detailed discussion on this topic visit [[Running-the-Instrumentation]].
+For a more detailed discussion or if encounter some problem on this topic visit [[Running-the-Instrumentation]].
 
 | Important |
 |:----------|
