@@ -68,7 +68,8 @@ It will run until '''CulebraTester''' Quits or it is interrupted (i.e. CTRL-C)
 
 ==== INSTRUMENTATION_FAILED ====
 
-    android.util.AndroidException: INSTRUMENTATION_FAILED: com.dtmilano.android.culebratester.test/com.dtmilano.android.uiautomatorhelper.UiAutomatorHelperTestRunner
+    android.util.AndroidException: INSTRUMENTATION_FAILED: 
+      com.dtmilano.android.culebratester.test/com.dtmilano.android.uiautomatorhelper.UiAutomatorHelperTestRunner
 	    at com.android.commands.am.Am.runInstrument(Am.java:890)
 	    at com.android.commands.am.Am.onRun(Am.java:400)
 	    at com.android.internal.os.BaseCommand.run(BaseCommand.java:51)
@@ -76,5 +77,7 @@ It will run until '''CulebraTester''' Quits or it is interrupted (i.e. CTRL-C)
 	    at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
 	    at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:262)
     INSTRUMENTATION_STATUS: id=ActivityManagerService
-    INSTRUMENTATION_STATUS: Error=Unable to find instrumentation info for:    ComponentInfo{com.dtmilano.android.culebratester.test/com.dtmilano.android.uiautomatorhelper.UiAutomatorHelperTestRunner}
+    INSTRUMENTATION_STATUS: Error=Unable to find instrumentation info for:
+
+  ComponentInfo{com.dtmilano.android.culebratester.test/com.dtmilano.android.uiautomatorhelper.UiAutomatorHelperTestRunner}
     INSTRUMENTATION_STATUS_CODE: -1
