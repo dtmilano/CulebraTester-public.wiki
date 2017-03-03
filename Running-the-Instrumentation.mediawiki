@@ -51,7 +51,7 @@ Then you will be able to use
 
 to access '''Culebra Tester UI'''.
 
-This has been mentioned in [https://github.com/dtmilano/CulebraTester/issues/3 If user doesn't want or can't connect device network CulebraTester can't continue #3].
+This has been mentioned in [https://github.com/dtmilano/CulebraTester/issues/3 If the user doesn't want or can't connect device network CulebraTester can't continue #3].
 
 == Instrumentation ==
 Once run by some of the alternatives mentioned above, the Instrumentation will run and wait
@@ -63,3 +63,18 @@ Once run by some of the alternatives mentioned above, the Instrumentation will r
 
 
 It will run until '''CulebraTester''' Quits or it is interrupted (i.e. CTRL-C)
+
+=== Problems running Instrumentation ===
+
+==== INSTRUMENTATION_FAILED ====
+
+    android.util.AndroidException: INSTRUMENTATION_FAILED:   com.dtmilano.android.culebratester.test/com.dtmilano.android.uiautomatorhelper.UiAutomatorHelperTestRunner
+	    at com.android.commands.am.Am.runInstrument(Am.java:890)
+	    at com.android.commands.am.Am.onRun(Am.java:400)
+	    at com.android.internal.os.BaseCommand.run(BaseCommand.java:51)
+	    at com.android.commands.am.Am.main(Am.java:121)
+	    at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+	    at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:262)
+    INSTRUMENTATION_STATUS: id=ActivityManagerService
+    INSTRUMENTATION_STATUS: Error=Unable to find instrumentation info for:    ComponentInfo{com.dtmilano.android.culebratester.test/com.dtmilano.android.uiautomatorhelper.UiAutomatorHelperTestRunner}
+    INSTRUMENTATION_STATUS_CODE: -1
