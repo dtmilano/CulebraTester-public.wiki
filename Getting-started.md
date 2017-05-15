@@ -26,7 +26,7 @@ For a more detailed discussion or if encounter some problem on this topic visit 
 
 | Important |
 |:----------|
-|As soon as the Instrumentation starts **CulebraTester** application will exit as they both cannot exist together, so it's normal to see it being dismissed from the screen after you run the previous command.|
+|As soon as the Instrumentation starts **CulebraTester** application will exit as they both cannot exist together, so it's normal to see it being dismissed from the screen after you run the previous command. Also, any generated python script contains code to kill **CulebraTester** as soon as it starts to avoid conflicts. It is recommended that you exit **CulebraTester** via Quit once you are done with the code generation. |
 
 # Interact with the main UI
 
