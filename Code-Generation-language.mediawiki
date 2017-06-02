@@ -169,10 +169,10 @@ public class MyClassNameHere {
 == Espresso ==
 '''Under Construction'''
 
-== Kotlin ==
+= Kotlin =
 The latest addition to the list of supported languages.
 
-=== Example ===
+== Example ==
 ```kotlin
 package my.package.here;
 
