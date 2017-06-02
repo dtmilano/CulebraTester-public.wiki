@@ -169,6 +169,68 @@ public class MyClassNameHere {
 == Espresso ==
 '''Under Construction'''
 
+== Kotlin ==
+The latest addition to the list of supported languages.
+
+=== Example ===
+```kotlin
+package my.package.here;
+
+/*************************************************************************
+ * CulebraTester (C) 2015-2017 Diego Torres Milano
+ *
+ * <p/>
+ ************************************************************************/
+
+import android.support.test.InstrumentationRegistry
+import android.support.test.runner.AndroidJUnit4
+import android.support.test.uiautomator.*
+import org.hamcrest.CoreMatchers.`is`
+import org.hamcrest.MatcherAssert.assertThat
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+import java.util.regex.Pattern
+
+
+/**
+ * @@Test comment here@@
+ * Instrumentation test, which will execute on an Android device.
+ *
+ * @see [Testing documentation](http://d.android.com/tools/testing)
+ */
+@RunWith(AndroidJUnit4::class)
+class MyClassNameHere {
+    private val TAG = "@@MyClassNameHere@@"
+    private val DEFAULT_TIMEOUT: Long = 1000
+    private var mDevice: UiDevice? = null
+
+    @Before
+    fun setUp() {
+        // Initialize UiDevice instance
+        val instrumentation = InstrumentationRegistry.getInstrumentation()
+        mDevice = UiDevice.getInstance(instrumentation)
+    }
+
+    /**
+     * @@Test comment here@@
+     * 
+     * @throws Exception
+     */
+    @Test
+    @Throws(Exception::class)
+    fun culebraGeneratedTest() {
+        mDevice!!.pressHome()
+        // should add sleep here
+        mDevice!!.findObject(By.clazz(Pattern.compile(".*")).desc("Apps").pkg("com.android.launcher3")).clickAndWait(Until.newWindow(), DEFAULT_TIMEOUT)
+        UiScrollable(UiSelector().resourceId("com.android.launcher3:id/apps_list_view").packageName("com.android.launcher3")).getChildByDescription(UiSelector().description("Contacts"), "Contacts", true).click()
+        val child1 = UiScrollable(UiSelector().resourceId("com.android.contacts:id/tab_pager").index(1).packageName("com.android.contacts")).getChildByText(UiSelector().text("Donald Duck"), "Donald Duck", true)
+        assertThat(child1.text, `is`("Donald Duck"))
+
+    }
+}
+```
+
 = Javascript =
 This is the only scripting language that can be executed directly on the device. In order to achieve this '''CulebraTester''' includes a specialized WebView to run the tests.
 
