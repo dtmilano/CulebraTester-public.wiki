@@ -47,7 +47,7 @@ Or use the [Shortcuts Menu](https://github.com/dtmilano/CulebraTester-public/wik
 # Save the generated code
 Once you press STOP the code is generated and displayed under SOURCE CODE. You can save it pressing SAVE or cutting & pasting.
 
-![](images/save-generated-code.png)
+![](images/getting-started-save-generated-code.png)
 
 # Features
 There are much more ways to interact with the device representation and generate code, see the complete list of [[Features]].
