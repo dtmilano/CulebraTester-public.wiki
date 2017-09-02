@@ -1,5 +1,10 @@
 # Start CulebraTester application
 
+> *IMPORTANT*: in order to work properly, two APKs have to be installed from Play:
+> * [Culebra Tester](https://play.google.com/store/apps/details?id=com.dtmilano.android.culebratester) 
+> * [Culebra Tester Instrumentation](https://play.google.com/store/apps/details?id=com.dtmilano.android.culebratester.test)
+
+
 Once installed from Play run **CulebraTester**
 
 ![](images/culebra-nexus5.png)
