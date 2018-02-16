@@ -11,6 +11,8 @@ Once installed from Play run **CulebraTester**
 
 This starts the network server and you will be able to connect to the URL shown on the screen from your desktop browser.
 
+> *IMPORTANT*: if you are using an emulator with Play read [Using emulator with Google Play support](https://github.com/dtmilano/CulebraTester-public/wiki/Using-emulator-with-Google-Play-support)
+
 # Open the URL
 
 Entering aforementioned URL in your desktop browser **CulebraTester** main page will be opened.
