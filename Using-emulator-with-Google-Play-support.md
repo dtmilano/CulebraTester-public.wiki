@@ -15,6 +15,7 @@ Now, that you have the port forwarded you can open in your browser this URL
 `$ curl -s http://localhost:9999/Assets/runinstrumentation.sh | bash`
 
 you should see
+
 `com.dtmilano.android.uiautomatorhelper.UiAutomatorHelper:
 `
 that should run for as long as you run the web app (don't kill it).  
