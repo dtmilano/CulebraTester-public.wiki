@@ -1,6 +1,6 @@
 # Installation
 From Google Play install
-* CulebraTester
+* [CulebraTester](https://play.google.com/store/apps/details?id=com.dtmilano.android.culebratester)
 * CulebraTester Instrumentation
 
 # Forwarding port
