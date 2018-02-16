@@ -18,6 +18,7 @@ you should see
 
 `com.dtmilano.android.uiautomatorhelper.UiAutomatorHelper:
 `
+
 that should run for as long as you run the web app (don't kill it).  
 
 # Enjoy
