@@ -5,3 +5,13 @@ From Google Play install
 
 # Forwarding port
 `$  adb -s emulator-5554 forward tcp:9999 tcp:9999`
+
+# Open URL in browser
+Now, that you have the port forwarded you can open in your browser this URL
+
+`http://localhost/9999`
+
+# Run Instrumentation
+`$ curl -s http://localhost:9999/Assets/runinstrumentation.sh | bash`
+
+# Enjoy
