@@ -3,6 +3,11 @@ From Google Play install
 * [CulebraTester](https://play.google.com/store/apps/details?id=com.dtmilano.android.culebratester)
 * [CulebraTester Instrumentation](https://play.google.com/store/apps/details?id=com.dtmilano.android.culebratester.test)
 
+# Running on emulator
+![emulator with play](https://raw.githubusercontent.com/wiki/dtmilano/CulebraTester-public/images/emulator-play-url.png)
+
+The url is highlighted in the previous image.
+
 # Forwarding port
 `$  adb -s emulator-5554 forward tcp:9999 tcp:9999`
 
