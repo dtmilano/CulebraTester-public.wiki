@@ -17,6 +17,7 @@ ERR_CONNECTION_REFUSED
 ```
 
 This means that the connection was refused and the desktop browser cannot reach the server on the device.
+
 Check:
 * firewall blocking the connection
 * wifi router blocking connections between devices
