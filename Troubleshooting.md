@@ -86,4 +86,12 @@ or empty if it doesn't.
 
 So if the service is listening then your problems are circumscribed to the network. You can ask the network administrator to change the policies for the devices you are using and allow traffic between them.
 
-If this is not an alternative, you can always use the emulator with Google Play support as described in [Using emulator with Google Play-support](https://github.com/dtmilano/CulebraTester-public/wiki/Using-emulator-with-Google-Play-support).
+If this is not an alternative, you can resort to `adb` port forwarding and, as your device is also connected via USB to be able to start the *Instrumentation* you can run
+
+```
+$ adb forward tcp:9999 tcp:9999
+```
+
+and open `http://localhost:9999` instead of `http://192.168.2.189:9999` (or whatever IP you device have).
+
+Still, there is another option, you can always use the emulator with Google Play support as described in [Using emulator with Google Play-support](https://github.com/dtmilano/CulebraTester-public/wiki/Using-emulator-with-Google-Play-support).
