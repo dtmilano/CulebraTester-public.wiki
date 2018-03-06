@@ -83,3 +83,7 @@ tcp6       0      0 :::9999                 :::*                    LISTEN
 ```
 
 or empty if it doesn't.
+
+So if the service is listening then your problems are circumscribed to the network. You can ask the network administrator to change the policies for the devices you are using and allow traffic between them.
+
+If this is not an alternative, you can always use the emulator with Google Play support as described in [Using emulator with Google Play-support](https://github.com/dtmilano/CulebraTester-public/wiki/Using-emulator-with-Google-Play-support).
