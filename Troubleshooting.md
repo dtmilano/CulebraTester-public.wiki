@@ -53,7 +53,9 @@ if it works, will show
 < Content-Length: 93
 < 
 * Connection #0 to host 192.168.2.189 left intact
-<html><body>Redirected: <a href="/Assets/culebra.html">/Assets/culebra.html</a></body></html>
+<html><body>
+   Redirected: <a href="/Assets/culebra.html">/Assets/culebra.html</a>
+</body></html>
 ```
 
 and if it doesn't
