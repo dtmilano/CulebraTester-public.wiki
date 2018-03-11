@@ -19,6 +19,8 @@ Entering aforementioned URL in your desktop browser **CulebraTester** main page 
 
 ![](images/getting-started-open-url.png)
 
+If for some reason you cannot open the previous URL see [[Troubleshooting]].
+
 # Run the Instrumentation
 
 At this point, you need `add` connected to your device to be able to run the Instrumentation. Once it's done the `add` connection is not needed anymore as all the communication happens through the network.
