@@ -26,7 +26,11 @@ If there are more than one device connected a menu will be presented to select t
 
 
 ==== Windows ====
-?
+You may execute the same as Linux if you have `bash` installed, or you can just run
+
+    adb shell am instrument -w com.dtmilano.android.culebratester.test/com.dtmilano.android.uiautomatorhelper.UiAutomatorHelperTestRunner
+
+if you have only one device connected or specify the correct serial number parameter.
 
 === Using script ===
 If you have access to the source code, go to '''Culebra Tester''' directory and then execute:
